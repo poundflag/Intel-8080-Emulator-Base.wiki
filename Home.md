@@ -1,6 +1,6 @@
 Welcome to the Intel-8080-Emulator-Base wiki!
 
-## Whom this is intended to
+## Whom this is intended for
 The Intel-8080-Emulator-Base is a simple Intel 8080 Emulator, which is intended for the use
 in a project that might require a Intel 8080 (f.e. Space Invaders Emulator, Microsoft Basic ...)
 
