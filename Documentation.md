@@ -36,7 +36,13 @@ Mapping a component (f.e. a RAM component) to the BusController is pretty easy! 
 ![Diagram of the Register-Component](https://raw.githubusercontent.com/poundflag/Intel-8080-Emulator-Base/main/doc/Registers-Component.png)
 
 ### What is a register?
+TODO Later
 ### What does the Register-Component do?
+The Register-Component represents all implemented registers and registerpairs in the Intel 8080. Other classes (such as the instructions) access the registers via. the get() & getFlagRegister method.<br>
+The registers are represented via. a enum class called "Registers::Register".<br>
+
+It is also possible to access the registerpairs from the same controller. This is possible with the methods getRegisterPair() & setRegisterPair()
+
 ### What if I want to add a register?
 
 <br>
